@@ -2,6 +2,19 @@
 
 This repository contains an Ada/SPARK implementation of the **CB Algorithm (CI Tests + K2)** for Bayesian Network structure learning, based on research from the paper "A Survey on Bayesian Network Structure Learning from Data".
 
+## Contents
+
+- [Overview](#overview)
+- [Implementation Status](#implementation-status)
+- [Technical Details](#technical-details)
+- [Limitations and Known Issues](#limitations-and-known-issues)
+- [Usage](#usage)
+- [File Structure](#file-structure)
+- [Test Results](#test-results)
+- [Future Work](#future-work)
+- [Contributing](#contributing)
+- [License](#license)
+
 ## Overview
 
 The implementation provides a formally verified (using GNATPROVE) solution for learning Bayesian Network structures from data, combining:
@@ -163,20 +176,6 @@ end My_Program;
 - `bayesian_network_learning.adb` - Implementation
 - `README.md` - This file
 
-## Version History
-
-### Main Files
-- **bayesian_network_learning.ads**: Version 0.30 (specification)
-- **bayesian_network_learning.adb**: Version 0.36 (implementation)
-- **bayesian_network_learning.gpr**: Version 0.17 (project file)
-
-### Test Files
-- **test_cb_algorithm.adb**: Version 0.03 (test program)
-
-### Version Increment Rule
-- All files increment by +0.01 after each modification
-- Initial version for new files: 0.01
-
 ## Test Results
 
 ### Successful Compilation and Execution
@@ -246,3 +245,5 @@ Contributions are welcome. Please ensure:
 ## License
 
 This project is open source and available for research and educational purposes.
+
+The version history is in [CHANGELOG.md](CHANGELOG.md).
